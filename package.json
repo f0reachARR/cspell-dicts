@@ -9,9 +9,13 @@
     ]
   },
   "scripts": {
-    "test": "npm run test --workspaces"
+    "test": "bun run --workspaces test"
   },
   "devDependencies": {
-    "cspell": "^6.8.1"
+    "cspell": "^6.8.1",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
   }
 }

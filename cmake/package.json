@@ -1,5 +1,5 @@
 {
-  "name": "cmake",
+  "name": "@tier4/cspell-dicts-cmake",
   "scripts": {
     "test": "cspell -v -c ./cspell-ext.json --languageId=cmake words.txt"
   }

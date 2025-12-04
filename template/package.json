@@ -1,5 +1,5 @@
 {
-  "name": "template",
+  "name": "@tier4/cspell-dicts-template",
   "scripts": {
     "test": "cspell -v -c ./cspell-ext.json --languageId=* words.txt"
   }
